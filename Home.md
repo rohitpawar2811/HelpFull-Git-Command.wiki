@@ -2,10 +2,7 @@ Welcome to the HelpFull-Git-Command wiki!
 
 ### HelpFull-Git-Command
 
-
-**git stash --patch**
-
-1)
+1) **git stash --patch**
 git stash push -- applications/hwmapps/src/main/java/co/hotwax/shipping/gateway/common/ShippingGatewayRequestServices.java
 
 
@@ -16,9 +13,7 @@ You can do that using git stash --patch (or git stash -p) -- you'll enter intera
 
 Not the most user-friendly approach, but it gets the work done if you really need it.
 
-
 2)
-
 git stash save
 git checkout branch
 // do something
