@@ -2,7 +2,7 @@ Welcome to the HelpFull-Git-Command wiki!
 
 ### HelpFull-Git-Command
 
-1) **git stash --patch**
+1). **git stash --patch**
 git stash push -- applications/hwmapps/src/main/java/co/hotwax/shipping/gateway/common/ShippingGatewayRequestServices.java
 
 
@@ -13,7 +13,7 @@ You can do that using git stash --patch (or git stash -p) -- you'll enter intera
 
 Not the most user-friendly approach, but it gets the work done if you really need it.
 
-2)
+2).
 git stash save
 git checkout branch
 // do something
@@ -21,7 +21,8 @@ git checkout oldbranch
 git stash pop
 
 Yes, stash is global, not branch specific, if I stash pop after switching branch I'll get the same stash as on the other branch(es).
-3)
+
+3).
 git diff framework/service/org/moqui/impl/InstanceServices.xml framework/src/main/resources/MoquiDefaultConf.xml framework/build.gradle > moqui_multi_instance1.patch
 git patch making cmd
 
